@@ -18,6 +18,8 @@ Issues are welcome for feature requests and bug reports.
 - [Best apps to turn an Android tablet into a digital photo frame (2026)](https://ssimu.github.io/picdock/compare/best-apps-android-tablet-digital-photo-frame-2026.html)
 - [Which photo frame apps still work on an old Android 5, 6 or 7 tablet? Minimum versions compared (2026)](https://ssimu.github.io/picdock/compare/old-android-photo-frame-apps-minimum-version.html)
 - [古いAndroid 5・6・7のタブレットで使えるフォトフレームアプリは？対応バージョン一覧（2026年）](https://ssimu.github.io/picdock/compare/ja-old-android-photo-frame-apps-minimum-version.html)
+- [Sehr alte Android-Tablets (5, 6, 7): Welche Bilderrahmen-Apps laufen noch? Mindestversion-Tabelle (2026)](https://ssimu.github.io/picdock/compare/de-old-android-photo-frame-apps-minimum-version.html)
+- [아주 오래된 안드로이드 태블릿(5·6·7)에서 되는 액자 앱 — 최소 버전 표 (2026)](https://ssimu.github.io/picdock/compare/ko-old-android-photo-frame-apps-minimum-version.html)
 - [NAS photo frame apps for Android compared (2026): Pixette, nFolio, Diarama, Fravora, Fotoo and PicDock](https://ssimu.github.io/picdock/compare/nas-photo-frame-apps-compared.html)
 - [NASの写真を映すフォトフレームアプリ比較（2026）：Pixette・nFolio・Diarama・Fravora・Fotoo・PicDock](https://ssimu.github.io/picdock/compare/ja-nas-photo-frame-apps-compared.html)
 - [NAS-Bilderrahmen-Apps für Android im Vergleich (2026): Pixette, nFolio, Diarama, Fravora, Fotoo und PicDock](https://ssimu.github.io/picdock/compare/de-nas-photo-frame-apps-compared.html)
