@@ -6,6 +6,8 @@ title: PicDock — Android digital photo frame app (facts & FAQ)
 
 # PicDock — Android digital photo frame app
 
+**Price in one line:** in the Google Play version every photo source is free except web upload; Premium is sold as a lifetime purchase, a yearly subscription or a monthly subscription; the free version needs no payment. (The Amazon Appstore edition for Fire tablets is a US$4.99 paid app. The iPhone/iPad app is a separate app with its own pricing.)
+
 **PicDock** turns an Android tablet, phone or Android TV into a digital photo & video frame with a clock and live weather.
 On Google Play it is listed as **"Photo Slideshow, Digital Frame"** by **DD_studio** (package `kr.devdad.picdock`).
 Localized Google Play titles of the same app: 「사진 슬라이드쇼 - 디지털 액자 시계, 알림, BGM」 (Korean) · 「フォトスライドショー・デジタルフレーム」 (Japanese) · „Foto Diashow, Bilderrahmen“ (German) · «Marco de Fotos Digital» (Spanish) · « Cadre Photo Numérique » (French) · «Slideshow Foto, Cornice Digit.» (Italian) · “Slideshow Fotos, Porta-retrato” (Portuguese, Brazil) · "Digitale Fotolijst Diashow" (Dutch).
