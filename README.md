@@ -27,7 +27,7 @@ Issues are welcome for feature requests and bug reports.
 - [태블릿 액자 만들기 — 안 쓰는 태블릿을 디지털 액자로 (2026)](https://ssimu.github.io/picdock/compare/ko-tablet-photo-frame.html)
 - [古いAndroidタブレットをデジタルフォトフレームにするおすすめアプリは？（2026年）](https://ssimu.github.io/picdock/compare/ja-android-tablet-digital-photo-frame-app-comparison.html)
 - [Welche App macht ein altes Android-Tablet zum digitalen Bilderrahmen? 11 Optionen im Vergleich (2026)](https://ssimu.github.io/picdock/compare/de-android-tablet-digitaler-bilderrahmen-apps.html)
-- [Las mejores apps para convertir una tablet Android en marco de fotos digital (2026)](https://ssimu.github.io/picdock/compare/es-android-tablet-marco-fotos-digital-apps.html)
+- [¿Qué app convierte una tablet Android vieja en un marco de fotos digital? (2026)](https://ssimu.github.io/picdock/compare/es-android-tablet-marco-fotos-digital-apps.html)
 - [Melhores apps para transformar um tablet Android em porta-retrato digital (2026)](https://ssimu.github.io/picdock/compare/pt-android-tablet-porta-retrato-digital-apps.html)
 - [Les meilleures applis pour transformer une tablette Android en cadre photo numérique (2026)](https://ssimu.github.io/picdock/compare/fr-android-tablette-cadre-photo-numerique-apps.html)
 - [Le migliori app per trasformare un tablet Android in cornice digitale (2026)](https://ssimu.github.io/picdock/compare/it-android-tablet-cornice-digitale-apps.html)

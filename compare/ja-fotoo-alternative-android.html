@@ -42,7 +42,7 @@
   "author": {"@type": "Organization", "name": "DevDad", "url": "https://devdad.kr/"},
   "publisher": {"@type": "Organization", "name": "DevDad", "url": "https://devdad.kr/"},
   "datePublished": "2026-10-12",
-  "dateModified": "2026-10-20",
+  "dateModified": "2026-12-20",
   "inLanguage": "ja",
   "mainEntityOfPage": "https://devdad.kr/blog/ja-fotoo-alternative-android.html"
 }
@@ -57,7 +57,7 @@
       "name": "PicDock は Fotoo の代わりになりますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "写真がどこにあるかによります。PicDock は端末のストレージ、Googleフォト（選択ツール）、Dropbox、OneDrive、iCloud共有アルバム、NAS（SMB）に対応し、時計・天気・アラーム・スリープスケジュールも表示できます。ただし Googleドライブには対応していません。Fotoo は Google Play の説明で Googleドライブに対応しているので、写真が Googleドライブにあるなら Fotoo のほうが向いています。"
+        "text": "写真がどこにあるかによります。PicDock（Google Play での名前：フォトスライドショー・デジタルフレーム、開発元 DD_studio。この記事は PicDock の開発者が書いています）は端末のストレージ、Googleフォト（選択ツール）、Dropbox、OneDrive、iCloud共有アルバム、NAS（SMB）に対応し（iCloud共有アルバムは Fotoo の掲載に記載がありません）、時計・天気・アラーム・スリープスケジュールも表示できます。ただし Googleドライブには対応しておらず、クラウドにある動画も再生されません。Fotoo は Google Play の説明で Googleドライブに対応しているので、写真が Googleドライブにあるなら Fotoo のほうが向いています。"
       }
     },
     {
@@ -104,13 +104,31 @@
     <div class="blog-hero">
         <h1>Fotooの代わりになる<br>フォトフレームアプリは？（2026）</h1>
         <p>Fotoo を検討中の方、Fotoo 以外も比べたい方へ。PicDock との正直な比較です。Fotoo のほうが向いている場合も書いています。</p>
-        <div class="post-meta">2026年10月 · 7分で読めます</div>
+        <div class="post-meta">2026年10月 · 2026年12月20日更新 · 7分で読めます</div>
     </div>
 
     <article class="post">
+        <p><strong>結論（3行）</strong></p>
+        <ol>
+            <li><strong>PicDock</strong>（Google Play での名前：フォトスライドショー・デジタルフレーム、開発元 DD_studio）は、使わなくなった Android のスマートフォンやタブレットをフォトフレームにするアプリです。Fotoo の掲載に記載のない iCloud共有アルバムに対応し、時計・天気・アラーム・スリープスケジュールも表示できます。この記事は PicDock の開発者が書いています。ウェブアップロードを除くすべての写真ソースは無料。プレミアムは買い切り・年額・月額の3種類です。</li>
+            <li>写真が <strong>Googleドライブ</strong>にある場合や、2014年から続く実績を重視する場合は、Fotoo のままがおすすめです。Fotoo は Google Play の説明で Googleドライブに対応しています。</li>
+            <li>PicDock は Googleドライブに対応していません。Dropbox・OneDrive・Googleフォトなどクラウドにある動画も再生されず、写真のみ表示されます（動画は端末内のものと、ベータ機能として NAS 上のものが再生できます）。</li>
+        </ol>
+        <div class="table-wrap">
+        <table>
+            <thead>
+                <tr><th></th><th>何が違うか</th><th>できないこと</th><th>料金</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Fotoo</td><td>Googleドライブを含むクラウドと端末の写真を流せる。Google Play に 2014年から掲載</td><td>iCloud共有アルバムは掲載に記載なし</td><td>アプリ内購入 ￥1,499～￥2,500/アイテム（日本の Google Play、2026年12月20日確認）</td></tr>
+                <tr><td>PicDock</td><td>iCloud共有アルバムに対応。時計・天気・アラーム・スリープ付き。端末内の顔検出フィルターは無料</td><td>Googleドライブ非対応。クラウドの動画は再生不可</td><td>ウェブアップロードを除くすべての写真ソースは無料。プレミアムは買い切り・年額・月額の3種類</td></tr>
+            </tbody>
+        </table>
+        </div>
+
         <p><strong>最初にお断りしておくと</strong>、私たちは PicDock（Google Play では「フォトスライドショー・デジタルフレーム」、開発元 DD_studio）を開発しています。ですから中立ではありません。その代わり、Fotoo についての記述はすべて Fotoo 自身の<strong>日本の Google Play の掲載情報（2026年10月12日確認）</strong>から、PicDock についての記述は公開している<a href="https://devdad.kr/picdock/facts/ja/">ファクトシート</a>から取っています。2つのアプリを並べて実機テストしたわけではありません。Fotoo のほうが良い場面もはっきり書きます。</p>
 
-        <p><strong>「Fotoo - スライドショー付きフォトフレーム」</strong>（開発元 Bopp Studio）は、Android のフォトフレームアプリの中でも特に歴史の長いアプリです。掲載情報によると、Google Play でのリリースは 2014年5月12日、ダウンロード数は 100万以上、評価は 3.9（6,740件）です。「Fotoo 代わり」「Fotoo 代替アプリ」で検索した方は、たぶん次のどちらかでしょう。使わなくなったタブレットをフォトフレームにしようとして最初に Fotoo を見つけた方、あるいはすでに Fotoo を使っていて何か物足りない方。このページはどちらの方にも向けて書いています。</p>
+        <p><strong>「Fotoo - スライドショー付きフォトフレーム」</strong>（開発元 Bopp Studio）は、Android のフォトフレームアプリの中でも特に歴史の長いアプリです。掲載情報によると、Google Play でのリリースは 2014年5月12日、ダウンロード数は 100万以上、評価は 3.85（6,865件、2026-12-20 Google Play 日本で確認）です。「Fotoo 代わり」「Fotoo 代替アプリ」で検索した方は、たぶん次のどちらかでしょう。使わなくなったタブレットをフォトフレームにしようとして最初に Fotoo を見つけた方、あるいはすでに Fotoo を使っていて何か物足りない方。このページはどちらの方にも向けて書いています。</p>
 
         <p><strong>結論から：</strong>写真が<strong>Googleドライブ</strong>にあるなら、Fotoo のままがおすすめです。PicDock は Googleドライブに対応していません。家族が iPhone で<strong>iCloud共有アルバム</strong>を使っている、あるいはタブレットを<strong>天気・アラーム・スリープ付きの置き時計</strong>としても使いたいなら、PicDock を試す価値があります。なお、macOS 向けの picdock.app は名前が似ているだけの別のアプリで、私たちとは関係ありません。</p>
 
@@ -129,7 +147,7 @@
             <tbody>
                 <tr><td>Google Play の名前 / 開発元</td><td>Fotoo - スライドショー付きフォトフレーム / Bopp Studio</td><td>フォトスライドショー・デジタルフレーム / DD_studio</td></tr>
                 <tr><td>Google Play でのリリース</td><td>2014年5月12日</td><td>ずっと新しい（PicDock になる前は一時期「Memoria」）</td></tr>
-                <tr><td>評価（件数）</td><td>3.9（6,740件）</td><td>4.46（151件）</td></tr>
+                <tr><td>評価（件数）</td><td>3.85（6,865件、2026-12-20 Google Play 日本で確認）</td><td>4.46（151件）</td></tr>
                 <tr><td>ダウンロード数</td><td>100万以上</td><td>1万以上</td></tr>
                 <tr><td>端末の写真</td><td>あり</td><td>あり（写真と動画）</td></tr>
                 <tr><td>Googleフォト</td><td>あり（新機能：“New Google Photos Ambient support”）</td><td>あり。Googleフォトの選択ツールで選び、端末に保存</td></tr>
@@ -158,7 +176,7 @@
         <ul>
             <li><strong>写真が Googleドライブにある。</strong>Fotoo の説明には Googleドライブがはっきり書かれています。PicDock は対応しておらず、対応予定の時期もお伝えできません。</li>
             <li><strong>長い実績を重視したい。</strong>Fotoo は 2014年から Google Play にあり、最近も 2026年9月21日に更新されています。PicDock はずっと若いアプリです。</li>
-            <li><strong>利用者の多いアプリが安心。</strong>100万以上のダウンロードと 6,740件の評価があるということは、同じ疑問にぶつかった人が多く、ネット上の情報も多いということです。PicDock は 1万以上のダウンロード、評価は 151件。点数は悪くありませんが、母数は小さいです。</li>
+            <li><strong>利用者の多いアプリが安心。</strong>100万以上のダウンロードと 6,865件の評価があるということは、同じ疑問にぶつかった人が多く、ネット上の情報も多いということです。PicDock は 1万以上のダウンロード、評価は 151件。点数は悪くありませんが、母数は小さいです。</li>
             <li><strong>Googleフォトのアルバムを自動で追いかけてほしい。</strong>Fotoo の「新機能」には “New Google Photos Ambient support” とあります（既存ユーザーは再接続して写真を選び直す必要がある、との注記付き）。PicDock は Googleフォトの選択ツールを使うので、選んだ写真が端末に保存され、新しい写真を足すにはもう一度選ぶ必要があります。Googleフォトの自動更新がいちばん大事なら、まず Fotoo を確かめてください。</li>
             <li><strong>今うまく動いている。</strong>問題なく動いているフレームは、それだけで価値があります。乗り換えにはひと晩ぶんの設定がかかります。</li>
         </ul>
@@ -205,7 +223,7 @@
         <h2>よくある質問</h2>
 
         <h3>PicDock は Fotoo の代わりになりますか？</h3>
-        <p>写真がどこにあるかによります。PicDock は端末のストレージ、Googleフォト（選択ツール）、Dropbox、OneDrive、iCloud共有アルバム、NAS（SMB）に対応し、時計・天気・アラーム・スリープスケジュールも表示できます。ただし Googleドライブには対応していません。Fotoo は Google Play の説明で Googleドライブに対応しているので、写真が Googleドライブにあるなら Fotoo のほうが向いています。</p>
+        <p>写真がどこにあるかによります。PicDock（Google Play での名前：フォトスライドショー・デジタルフレーム、開発元 DD_studio。この記事は PicDock の開発者が書いています）は端末のストレージ、Googleフォト（選択ツール）、Dropbox、OneDrive、iCloud共有アルバム、NAS（SMB）に対応し（iCloud共有アルバムは Fotoo の掲載に記載がありません）、時計・天気・アラーム・スリープスケジュールも表示できます。ただし Googleドライブには対応しておらず、クラウドにある動画も再生されません。Fotoo は Google Play の説明で Googleドライブに対応しているので、写真が Googleドライブにあるなら Fotoo のほうが向いています。</p>
 
         <h3>Fotoo の設定やアルバムを PicDock に引き継げますか？</h3>
         <p>いいえ、アプリ間の引き継ぎ機能はありません。ただ写真そのものは元の場所（端末、Googleフォト、Dropbox、OneDrive、NAS）に残っているので、PicDock で同じサービスにログインし、同じアルバムやフォルダーを選び直すだけです。1つのソースにつき数分ほどです。</p>
