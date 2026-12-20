@@ -14,13 +14,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Use Your Own Photos (NAS, OneDrive, Dropbox) as an Android TV / Google TV Screensaver (2026)</title>
-    <meta name="description" content="Google TV's Ambient mode shows Google Photos. For photos on a NAS, OneDrive or Dropbox you need another route. What actually works in 2026: a third-party screensaver for photos stored on the TV, a full-screen slideshow app for a NAS, and the limits we checked in the code.">
+    <meta name="description" content="Google TV's Ambient mode shows Google Photos. For photos on a NAS, OneDrive or Dropbox you need another route. What works in 2026, and what PicDock does on a TV in the code we checked. Note: PicDock is not currently available for Android TV / Google TV on Google Play (phones and tablets only; checked 2026-12-20).">
     <link rel="canonical" href="https://devdad.kr/blog/android-tv-photo-screensaver-nas.html">
     <link rel="alternate" hreflang="en" href="https://devdad.kr/blog/android-tv-photo-screensaver-nas.html">
     <link rel="alternate" hreflang="x-default" href="https://devdad.kr/blog/android-tv-photo-screensaver-nas.html">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Use Your Own Photos (NAS, OneDrive, Dropbox) as an Android TV / Google TV Screensaver (2026)">
-    <meta property="og:description" content="Ambient mode shows Google Photos. For a NAS, OneDrive or Dropbox: what works as a screensaver, what works as a full-screen slideshow, and what does not.">
+    <meta property="og:description" content="Ambient mode shows Google Photos. For a NAS, OneDrive or Dropbox: what works as a screensaver, what works as a full-screen slideshow, and what does not. PicDock is not currently available for Android TV / Google TV on Google Play (checked 2026-12-20).">
     <meta property="og:image" content="https://devdad.kr/blog/images/picdock-living-room-evening-frame.jpg">
     <meta property="og:url" content="https://devdad.kr/blog/android-tv-photo-screensaver-nas.html">
     <link rel="stylesheet" href="https://devdad.kr/styles.css">
@@ -30,7 +30,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Use Your Own Photos (NAS, OneDrive, Dropbox) as an Android TV / Google TV Screensaver (2026)",
-  "description": "How to show your own photos on an Android TV or Google TV when they are not in Google Photos. Google TV Ambient mode uses Google Photos. PicDock's Android screensaver (version 1.8.8) shows photos stored on the TV itself and does not read a NAS, OneDrive or Dropbox; for NAS photos, PicDock's full-screen slideshow launched from the TV home reads an SMB share directly. OneDrive and Dropbox sign-in on a TV is not verified.",
+  "description": "How to show your own photos on an Android TV or Google TV when they are not in Google Photos. Google TV Ambient mode uses Google Photos. PicDock's Android screensaver (version 1.8.8) shows photos stored on the TV itself and does not read a NAS, OneDrive or Dropbox; for NAS photos, PicDock's full-screen slideshow launched from the TV home reads an SMB share directly. OneDrive and Dropbox sign-in on a TV is not verified. Note: PicDock is not currently available for Android TV / Google TV on Google Play (phones and tablets only; checked 2026-12-20), so these describe what the app does on a TV, not something you can install from Google Play today.",
   "image": "https://devdad.kr/blog/images/picdock-living-room-evening-frame.jpg",
   "author": {
     "@type": "Organization",
@@ -43,7 +43,7 @@
     "url": "https://devdad.kr/"
   },
   "datePublished": "2026-09-24",
-  "dateModified": "2026-10-14",
+  "dateModified": "2026-12-20",
   "inLanguage": "en",
   "mainEntityOfPage": "https://devdad.kr/blog/android-tv-photo-screensaver-nas.html"
 }
@@ -53,10 +53,10 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Show photos from a NAS on an Android TV or Google TV",
-  "description": "Open PicDock from the TV home, add the NAS as an SMB share, and leave the full-screen slideshow running. PicDock's screensaver component only shows photos stored on the TV, so the slideshow app is the route for NAS photos.",
+  "description": "This route depends on PicDock being installable on the TV, which it currently is not from Google Play (checked 2026-12-20). In principle: open PicDock from the TV home, add the NAS as an SMB share, and leave the full-screen slideshow running. PicDock's screensaver component only shows photos stored on the TV, so the slideshow app is the route for NAS photos.",
   "totalTime": "PT15M",
   "tool": [
-    {"@type": "HowToTool", "name": "Android TV or Google TV device with PicDock installed"},
+    {"@type": "HowToTool", "name": "Android TV or Google TV device with PicDock installed (not currently possible from Google Play, checked 2026-12-20)"},
     {"@type": "HowToTool", "name": "A NAS or computer sharing a photo folder over SMB (Synology, QNAP, Windows share) on the same network"},
     {"@type": "HowToTool", "name": "The TV remote (D-pad)"}
   ],
@@ -69,7 +69,7 @@
     {
       "@type": "HowToStep",
       "name": "Open PicDock from the TV home",
-      "text": "PicDock declares a TV launcher entry, so it appears among the apps on the Android TV / Google TV home. Open it with the remote."
+      "text": "PicDock's code declares a TV launcher entry, so it would appear among the apps on the TV home, but PicDock is not currently available for Android TV / Google TV on Google Play (checked 2026-12-20). Open it with the remote if you have it installed."
     },
     {
       "@type": "HowToStep",
@@ -102,7 +102,7 @@
       "name": "Can an Android TV screensaver show photos from a NAS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not with PicDock's screensaver. In the released version 1.8.8, PicDock's Android screensaver shows photos stored on the device; if a NAS, OneDrive or Dropbox is selected as the source, the screensaver falls back to all photos on the device. For NAS photos, open the PicDock app from the TV home and let its full-screen slideshow run: that reads the SMB share directly and re-reads it every 15 minutes."
+        "text": "Not with PicDock's screensaver (and PicDock is not currently available for Android TV / Google TV on Google Play, checked 2026-12-20). In the released version 1.8.8, PicDock's Android screensaver shows photos stored on the device; if a NAS, OneDrive or Dropbox is selected as the source, the screensaver falls back to all photos on the device. If you could run PicDock on a TV, its full-screen slideshow would read the SMB share directly and re-reads it every 15 minutes."
       }
     },
     {
@@ -126,7 +126,7 @@
       "name": "Is PicDock free on Android TV?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Google Play version is free to download and the free version includes every photo source except web upload, NAS included. Optional Premium adds extras and is available as a lifetime one-time purchase or a yearly or monthly subscription."
+        "text": "PicDock is not currently available for Android TV / Google TV on Google Play (phones and tablets only; checked 2026-12-20). On the phone and tablet listing, the Google Play version is free to download and the free version includes every photo source except web upload, NAS included. Optional Premium adds extras and is available as a lifetime one-time purchase or a yearly or monthly subscription."
       }
     }
   ]
@@ -153,6 +153,8 @@
     </div>
 
     <article class="post">
+        <p><strong>Note (2026-12-20): PicDock is not currently available for Android TV / Google TV on Google Play — its listing covers phones and tablets only. The PicDock sections below describe what the app does on a TV, but you cannot install it on a TV from Google Play today.</strong></p>
+
         <p><strong>Disclosure up front.</strong> We make PicDock, the Android app discussed below, so we are not neutral. Every PicDock detail here was checked against the source code of the released version (1.8.8) in September 2026. Several of those details are limitations, and we say so plainly — including where PicDock's own screensaver does <strong>not</strong> do what this article's title asks.</p>
 
         <p>A TV is the biggest screen in most homes and it spends most of the day dark or showing a streaming app's idle screen. If your family photos already sit on a Synology or QNAP, in OneDrive or in Dropbox, it is natural to want them on the TV when nobody is watching. Google TV makes this easy only for one place: Google Photos.</p>
@@ -160,9 +162,9 @@
         <p><strong>Short answer:</strong></p>
         <ul>
             <li><strong>Photos in Google Photos</strong> → use Google TV's own <strong>Ambient mode</strong>. Nothing to install.</li>
-            <li><strong>Photos on a NAS</strong> → a system screensaver that reads a NAS is rare. The dependable route is a <strong>full-screen slideshow app opened from the TV home</strong>. PicDock's slideshow reads an SMB share directly; PicDock's <em>screensaver</em> does not.</li>
+            <li><strong>Photos on a NAS</strong> → a system screensaver that reads a NAS is rare. The dependable route is a <strong>full-screen slideshow app opened from the TV home</strong>. PicDock's slideshow reads an SMB share directly, but PicDock is not currently installable on a TV from Google Play; PicDock's <em>screensaver</em> does not read a NAS.</li>
             <li><strong>Photos in OneDrive or Dropbox</strong> → on a TV this depends on whether the app can sign in without a browser. For PicDock, TV sign-in is <strong>not verified</strong>.</li>
-            <li><strong>Photos copied onto the TV itself</strong> → PicDock can be picked as the Android screensaver, where your TV allows third-party screensavers.</li>
+            <li><strong>Photos copied onto the TV itself</strong> → a third-party screensaver app, where your TV allows them. PicDock has such a screensaver, but it is not currently available for TVs on Google Play.</li>
         </ul>
 
         <figure>
@@ -182,7 +184,7 @@
         <p>If your photos are, or can be, in Google Photos, use what the TV already has. On a Google TV: <strong>Settings → System → Ambient mode</strong>, choose <strong>Google Photos</strong> as the source and pick albums (Google's help page: <a href="https://support.google.com/googletv/answer/10070821?hl=en">Change the screensaver on Google TV</a>). It is free, starts by itself and needs no extra app. It does not read a NAS, OneDrive or Dropbox.</p>
 
         <h2>Option 2: A NAS → PicDock's full-screen slideshow</h2>
-        <p>What we checked in PicDock 1.8.8:</p>
+        <p><strong>This option depends on PicDock being installable on the TV, which it currently is not from Google Play (checked 2026-12-20).</strong> What we checked in the code of PicDock 1.8.8:</p>
         <ul>
             <li><strong>It appears on the TV home.</strong> The app declares a TV launcher entry (<code>LEANBACK_LAUNCHER</code>) and does not require a touchscreen, location hardware or Wi-Fi hardware.</li>
             <li><strong>It reads an SMB share</strong> — the file sharing that Synology, QNAP and Windows use — directly, so the photos stay on the NAS.</li>
@@ -200,14 +202,14 @@
         <p>What you give up compared with a screensaver: it does not start by itself when the TV goes idle. You open it when you want the photos on the screen, and leave it. Our <a href="https://devdad.kr/blog/nas-photo-frame-app.html">NAS photo frame guide</a> covers the NAS side (shares, sub-folders, what happens when the NAS is offline).</p>
 
         <h2>Option 3: Photos on the TV → PicDock as the screensaver</h2>
-        <p>PicDock also registers an Android screensaver (<code>PicDockDreamService</code>). In version 1.8.8 it:</p>
+        <p><strong>This option depends on PicDock being installable on the TV, which it currently is not from Google Play (checked 2026-12-20).</strong> The app's code also registers an Android screensaver (<code>PicDockDreamService</code>). In version 1.8.8 it:</p>
         <ul>
             <li>shows photos <strong>stored on the device</strong> — all photos, chosen albums or favourites — plus Google Photos picks that PicDock has already downloaded;</li>
             <li>uses the app's slideshow interval, shuffle, Ken Burns motion, clock and (if turned on) weather;</li>
             <li>responds to the remote: left/right (and the media next/previous keys) change the photo, up/down are ignored so a stray press does not end it, OK opens the app, Back closes the screensaver.</li>
         </ul>
         <p><strong>What it does not do:</strong> it does not read a NAS, OneDrive or Dropbox. If one of those is the app's photo source, the screensaver falls back to <strong>all photos on the device</strong>. With an iCloud shared album or a mix of several sources selected, the screensaver finds no photos. On a TV, where there are usually few photos stored locally, that makes the screensaver most useful for a folder of photos you have copied onto the TV. How to get files onto your TV's storage depends on the model; we have not verified USB drives.</p>
-        <p><strong>Choosing it:</strong> on Android TV the screensaver is usually under <strong>Settings → Device Preferences → Screen saver</strong>; on Google TV under <strong>Settings → System → Ambient mode</strong>. Menu names vary by TV maker. <strong>Some Google TV builds only offer Google's Ambient mode</strong> and do not list third-party screensavers at all; if PicDock is not in the list, your TV does not allow it, and the slideshow app (Option 2) is the fallback.</p>
+        <p><strong>Choosing it:</strong> on Android TV the screensaver is usually under <strong>Settings → Device Preferences → Screen saver</strong>; on Google TV under <strong>Settings → System → Ambient mode</strong>. Menu names vary by TV maker. <strong>Some Google TV builds only offer Google's Ambient mode</strong> and do not list third-party screensavers at all; for PicDock, which is not currently available for TVs on Google Play, this is moot; for other screensaver apps, if the app is not in the list your TV does not allow it.</p>
         <p>On a tablet or phone rather than a TV, the built-in options are different (Pixel screen saver, Pixel Tablet photo frame): see <a href="https://devdad.kr/blog/android-screensaver-your-photos.html">Android screensaver with your own photos</a>.</p>
 
         <h2>OneDrive and Dropbox on a TV</h2>
@@ -217,7 +219,7 @@
         <p>The Amazon Appstore version of PicDock runs on Fire TV as an app, with remote control support. <strong>Fire OS does not let third-party apps replace the screensaver</strong>, so on Fire TV it is the slideshow-app route only.</p>
 
         <h2>Getting PicDock onto a Google TV</h2>
-        <p>PicDock (Google Play name: <em>"Photo Slideshow, Digital Frame"</em>) is built for phones and tablets first. It runs on TVs and has a TV launcher entry, but it has not yet been published with TV artwork for Google Play's TV catalogue, so the Play Store on some TVs may not list it. We have not verified other installation routes. PicDock is not the macOS app picdock.app — that is an unrelated product.</p>
+        <p>PicDock (Google Play name: <em>"Photo Slideshow, Digital Frame"</em>) is built for phones and tablets first. Its code has a TV launcher entry, but it has not been published for Google Play's TV catalogue, so the Play Store on a TV does not list it (checked 2026-12-20). We have not verified other installation routes. PicDock is not the macOS app picdock.app — that is an unrelated product.</p>
 
         <h2>For media-server users: Plex and Jellyfin</h2>
         <p>If you already run <strong>Plex</strong> or <strong>Jellyfin</strong> with a photo library, their TV apps can browse and play that library, and the photos stay on your server. As screensavers they are more limited: Jellyfin's Android TV screensaver shows artwork from your media libraries, and using a <strong>photo library</strong> as the screensaver is an open <a href="https://features.jellyfin.org/posts/4063/photo-library-as-screensaver">feature request</a> (checked September 2026). We have not tested Plex's current TV screensaver options — check them in your own setup. If you do not already run a media server, setting one up just for a screensaver is a lot of work compared with Option 2.</p>
@@ -231,7 +233,7 @@
         <p>Google TV's Ambient mode shows albums from Google Photos. Other places need a third-party screensaver or a slideshow app, and some Google TV builds do not list third-party screensavers at all.</p>
 
         <h3>Can an Android TV screensaver show photos from a NAS?</h3>
-        <p>Not with PicDock's screensaver: in version 1.8.8 it shows photos stored on the device and falls back to them when a NAS, OneDrive or Dropbox is selected. Open the PicDock app instead — its slideshow reads the SMB share directly and re-reads it every 15 minutes.</p>
+        <p>Not with PicDock's screensaver: in version 1.8.8 it shows photos stored on the device and falls back to them when a NAS, OneDrive or Dropbox is selected. PicDock's slideshow reads the SMB share directly and re-reads it every 15 minutes, but PicDock is not currently available for Android TV / Google TV on Google Play (checked 2026-12-20).</p>
 
         <h3>Do OneDrive and Dropbox work on an Android TV?</h3>
         <p>Not verified. The sign-in needs a web page that many TVs cannot open, and a sign-in on your phone is not transferred. Use a NAS share or photos on the TV.</p>
@@ -240,10 +242,10 @@
         <p>As an app, yes. As a screensaver, no — Fire OS does not allow third-party screensavers.</p>
 
         <h3>Is PicDock free on Android TV?</h3>
-        <p>The Google Play version is free and includes every photo source except web upload. Premium is optional: lifetime one-time purchase, or yearly or monthly subscription.</p>
+        <p>PicDock is not currently available for Android TV / Google TV on Google Play (phones and tablets only; checked 2026-12-20). The phone and tablet version on Google Play is free and includes every photo source except web upload. Premium is optional: lifetime one-time purchase, or yearly or monthly subscription.</p>
 
         <h2>In short</h2>
-        <p>Google Photos → Ambient mode. A NAS → open a slideshow app from the TV home; PicDock's reads an SMB share and refreshes every 15 minutes, but its <strong>screensaver</strong> shows only photos stored on the TV. OneDrive and Dropbox on a TV → not verified for PicDock; use a NAS share or a tablet. Fire TV → app yes, screensaver no.</p>
+        <p>Google Photos → Ambient mode. A NAS → open a slideshow app from the TV home; PicDock's code reads an SMB share and refreshes every 15 minutes, but PicDock is not currently available for Android TV / Google TV on Google Play (checked 2026-12-20), and its <strong>screensaver</strong> shows only photos stored on the TV. OneDrive and Dropbox on a TV → not verified for PicDock (which is not installable on a TV from Google Play today); use a NAS share or a tablet. Fire TV → app yes, screensaver no.</p>
 
         <p><a href="https://play.google.com/store/apps/details?id=kr.devdad.picdock&amp;referrer=utm_source%3Ddevdad_blog%26utm_medium%3Dguide%26utm_campaign%3Dandroid_tv_screensaver">Get PicDock on Google Play</a> · <a href="https://devdad.kr/picdock/facts/">PicDock facts</a> · <a href="https://devdad.kr/blog/nas-photo-frame-app.html">NAS photo frame guide</a> · <a href="https://devdad.kr/blog/android-screensaver-your-photos.html">Photo screensaver on Android tablets and phones</a></p>
     </article>
